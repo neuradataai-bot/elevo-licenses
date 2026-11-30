@@ -501,5 +501,18 @@
     "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/alina-1.0.0/ALINA-1.0.0-Windows-Setup.exe",
     "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/alina-1.0.0",
     "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/alina-1.0.0"
+  },
+  "q40pro": {
+    "name": "Amira Q40 Pro",
+    "version": "1.0.0",
+    "date": "2026-11-30",
+    "notes": {
+      "pt": "- Primeira versão pública: equalizador de 40 bandas com bell, shelves, cortes de 6 a 96 dB/oct, notch, band pass, tilt e all pass.\n- EQ dinâmico e Stereo, L, R, Mid ou Side em cada banda.\n- Zero Latency e Natural Response (2x).\n- Assist: reconhece a fonte, encontra o que sai do esperado e propõe a banda para aplicar.\n- Context com Amira Link: Mix Hub, conflitos entre faixas e Unmask dinâmico.\n- Analisador pré e pós, Auto Gain, A/B e 21 presets.",
+      "en": "- First public release: a 40-band equalizer with bell, shelves, cuts from 6 to 96 dB/oct, notch, band pass, tilt and all pass.\n- Dynamic EQ and Stereo, L, R, Mid or Side on every band.\n- Zero Latency and Natural Response (2x).\n- Assist: recognises the source, finds what stands out and proposes the band to apply.\n- Context with Amira Link: Mix Hub, conflicts between tracks and dynamic Unmask.\n- Pre and post analyzer, Auto Gain, A/B and 21 presets."
+    },
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/q40pro-1.0.0/Amira-Q40-Pro-1.0.0-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/q40pro-1.0.0/Amira-Q40-Pro-1.0.0-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/q40pro-1.0.0",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/q40pro-1.0.0"
   }
 }
