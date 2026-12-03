@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-03T20:11:00.020Z",
+  "updated": "2026-12-03T20:11:24.683Z",
   "atri8": {
     "cd256b2403727e7cde23d325e413da34436324aaf5282408814db9a5f767423a": {
       "a": true
@@ -152,7 +152,11 @@
   },
   "valvox": {},
   "t36": {},
-  "sigma7": {},
+  "sigma7": {
+    "78104e56d8970c7faa62d0329495828ac7dda13759df6a6e077e0c1aeaca32c8": {
+      "a": true
+    }
+  },
   "dravo": {
     "54657fe818cc0153b3fd5bf61f6f5a090d2cafc17a6f6c652b00ed48ca6cc5f6": {
       "a": true
