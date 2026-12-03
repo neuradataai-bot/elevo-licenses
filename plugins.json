@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "updated": "2026-12-03T20:11:52.796Z",
+  "updated": "2026-12-03T20:12:11.742Z",
   "atri8": {
     "cd256b2403727e7cde23d325e413da34436324aaf5282408814db9a5f767423a": {
       "a": true
@@ -106,7 +106,11 @@
     }
   },
   "livre": {},
-  "studiochorus": {},
+  "studiochorus": {
+    "6e19781e78cb4f12afac07c07582b736f6b85ed2d4952b686e23bf7b54e132e3": {
+      "a": true
+    }
+  },
   "revelaprima": {
     "d4a6adcd58aa3709f2da592d15fec408eb4e077d0424537054b2f9b4b555063c": {
       "a": true
