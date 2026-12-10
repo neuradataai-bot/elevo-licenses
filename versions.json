@@ -1,11 +1,11 @@
 {
   "elevo": {
-    "version": "1.9.0",
+    "version": "1.9.1",
     "url": "https://elevo.click/#download",
-    "date": "2026-12-02",
+    "date": "2026-12-10",
     "notes": {
-      "pt": "- Em Ajustes, Enviar: o código pode valer só até alguém baixar, e o envio entregue sai da lista sozinho.\n- Pastas compartilhadas (Business e Studio): nome do projeto, senha, convite por e-mail, quem está na pasta e opção de remover alguém.",
-      "en": "- In Settings, Sending: a code can last only until someone downloads it, and a delivered send leaves the list by itself.\n- Shared folders (Business and Studio): a project name, a password, invitations by e-mail, who is in the folder and the option to remove someone."
+      "pt": "- A barra de quem envia não volta mais para 0% no meio do envio.\n- Downloads lentos ou interrompidos continuam de onde pararam, em vez de ficar recomeçando.\n- Cancelar um envio agora pede confirmação, e quem estava baixando é avisado de que o envio foi cancelado.\n- iPhone: o envio continua de onde estava quando a pessoa sai do elevo e volta.\n- Outras correções e melhorias de estabilidade.",
+      "en": "- The sender's bar no longer goes back to 0% in the middle of a send.\n- Slow or interrupted downloads go on from where they stopped, instead of starting again.\n- Cancelling a send now asks first, and whoever was downloading is told the send was cancelled.\n- iPhone: a transfer goes on from where it was when the person leaves elevo and comes back.\n- Other fixes and stability improvements."
     }
   },
   "atri8": {
