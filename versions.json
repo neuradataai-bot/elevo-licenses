@@ -49,29 +49,29 @@
   },
   "brabo73": {
     "name": "BRABO 73",
-    "version": "1.0.5",
-    "date": "2026-11-13",
+    "version": "1.0.6",
+    "date": "2026-12-24",
     "notes": {
-      "pt": "- Rodapé novo: o logo da Amira Audio no lugar de \"AMIRA LABS 2026 · MADE IN BRAZIL\".\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.\n- Instalador do Mac assinado e notarizado pela Apple.",
-      "en": "- New footer: the Amira Audio logo in place of \"AMIRA LABS 2026 · MADE IN BRAZIL\".\n- Same sound, same presets and the same license: install over the version you have.\n- Mac installer signed and notarized by Apple."
+      "pt": "- Painel atualizado: só o nome BRABO 73 no topo.\n- Corrigido no Mac: a versão para Pro Tools (AAX) aparece no Pro Tools depois de instalar.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.\n- Instalador do Mac assinado e notarizado pela Apple.",
+      "en": "- Refreshed panel: just the BRABO 73 name on top.\n- Fixed on Mac: the Pro Tools (AAX) version shows up in Pro Tools after installing.\n- Same sound, same presets and the same license: install over the version you have.\n- Mac installer signed and notarized by Apple."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.5/BRABO73-1.0.5-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.5/BRABO73-1.0.5-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.5",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.5"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.6/BRABO73-1.0.6-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.6/BRABO73-1.0.6-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.6",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.6"
   },
   "rack7": {
     "name": "Rack7",
-    "version": "1.0.4",
-    "date": "2026-11-12",
+    "version": "1.0.5",
+    "date": "2026-12-24",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Painel do BRABO 73 atualizado.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Refreshed BRABO 73 panel.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.4/Rack7-1.0.4-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.4/Rack7-1.0.4-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.4",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.4"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.5/Rack7-1.0.5-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.5/Rack7-1.0.5-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.5",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.5"
   },
   "kodala": {
     "name": "KODALA",
