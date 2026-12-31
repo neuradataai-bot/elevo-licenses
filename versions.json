@@ -10,509 +10,509 @@
   },
   "atri8": {
     "name": "ATRI8",
-    "version": "1.0.3",
-    "date": "2026-11-12",
+    "version": "1.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/atri8-1.0.3/ATRI8-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/atri8-1.0.3/ATRI8-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/atri8-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/atri8-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/atri8-1.0.4/ATRI8-1.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/atri8-1.0.4/ATRI8-1.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/atri8-1.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/atri8-1.0.4"
   },
   "rayo": {
     "name": "RAYO II",
-    "version": "1.0.4",
-    "date": "2026-11-15",
+    "version": "1.0.5",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Funciona sem licença dentro do MODAW STUDIO e do MODAW FREE.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Runs without a license inside MODAW STUDIO and MODAW FREE.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rayo-1.0.4/RAYO-II-1.0.4-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rayo-1.0.4/RAYO-II-1.0.4-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rayo-1.0.4",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rayo-1.0.4"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rayo-1.0.5/RAYO-II-1.0.5-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rayo-1.0.5/RAYO-II-1.0.5-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rayo-1.0.5",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rayo-1.0.5"
   },
   "cm600": {
     "name": "CM600",
-    "version": "1.0.3",
-    "date": "2026-11-12",
+    "version": "1.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/cm600-1.0.3/CM600-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/cm600-1.0.3/CM600-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/cm600-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/cm600-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/cm600-1.0.4/CM600-1.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/cm600-1.0.4/CM600-1.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/cm600-1.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/cm600-1.0.4"
   },
   "brabo73": {
     "name": "BRABO 73",
-    "version": "1.0.6",
-    "date": "2026-12-24",
+    "version": "1.0.7",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Painel atualizado: só o nome BRABO 73 no topo.\n- Corrigido no Mac: a versão para Pro Tools (AAX) aparece no Pro Tools depois de instalar.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.\n- Instalador do Mac assinado e notarizado pela Apple.",
-      "en": "- Refreshed panel: just the BRABO 73 name on top.\n- Fixed on Mac: the Pro Tools (AAX) version shows up in Pro Tools after installing.\n- Same sound, same presets and the same license: install over the version you have.\n- Mac installer signed and notarized by Apple."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.6/BRABO73-1.0.6-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.6/BRABO73-1.0.6-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.6",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.6"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.7/BRABO73-1.0.7-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/brabo73-1.0.7/BRABO73-1.0.7-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.7",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/brabo73-1.0.7"
   },
   "rack7": {
     "name": "Rack7",
-    "version": "1.0.5",
-    "date": "2026-12-24",
+    "version": "1.0.6",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Painel do BRABO 73 atualizado.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Refreshed BRABO 73 panel.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.5/Rack7-1.0.5-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.5/Rack7-1.0.5-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.5",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.5"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.6/Rack7-1.0.6-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/rack7-1.0.6/Rack7-1.0.6-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.6",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/rack7-1.0.6"
   },
   "kodala": {
     "name": "KODALA",
-    "version": "1.0.3",
-    "date": "2026-11-12",
+    "version": "1.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/kodala-1.0.3/KODALA-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/kodala-1.0.3/KODALA-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/kodala-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/kodala-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/kodala-1.0.4/KODALA-1.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/kodala-1.0.4/KODALA-1.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/kodala-1.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/kodala-1.0.4"
   },
   "korale": {
     "name": "Korale",
-    "version": "2.0.3",
-    "date": "2026-11-12",
+    "version": "2.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Corrigido: abre a partir do macOS 14. A 2.0.3 pedia o macOS 27.\n- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Fixed: opens on macOS 14 or later. Version 2.0.3 asked for macOS 27.\n- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/korale-2.0.3/Korale-2.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/korale-2.0.3/Korale-2.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/korale-2.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/korale-2.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/korale-2.0.4/Korale-2.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/korale-2.0.4/Korale-2.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/korale-2.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/korale-2.0.4"
   },
   "vera": {
     "name": "VERA",
-    "version": "2.0.2",
-    "date": "2026-11-28",
+    "version": "2.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Nova tecla CAPTURE no STUDIO: ligada, o VERA ouve o que ainda não ouviu enquanto a DAW toca; desligada, não capta nada.\n- Tocar de novo um trecho já afinado não capta nem refaz mais nada: as notas e todas as edições à mão continuam exatamente como estavam.\n- Tocar uma parte nova acrescenta notas só nela, sem mexer no que já foi feito.\n- RE-LISTEN liga a captura sozinho.",
-      "en": "- New CAPTURE key in STUDIO: on, VERA listens to what it has not heard yet while the DAW plays; off, it captures nothing.\n- Playing a part that is already tuned no longer captures it or redoes anything: notes and every hand edit stay exactly as they were.\n- Playing a new part adds notes only there, without touching what is done.\n- RE-LISTEN turns capture on by itself."
+      "pt": "- Corrigido: a DAW podia fechar com erro ao sair, depois de aberta a janela do VERA.\n- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Fixed: the DAW could end with an error on quitting once the VERA window had been opened.\n- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vera-2.0.2/VERA-2.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vera-2.0.2/VERA-2.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vera-2.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vera-2.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vera-2.0.3/VERA-2.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vera-2.0.3/VERA-2.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vera-2.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vera-2.0.3"
   },
   "vasto": {
     "name": "VASTO",
-    "version": "1.0.3",
-    "date": "2026-11-12",
+    "version": "1.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vasto-1.0.3/VASTO-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vasto-1.0.3/VASTO-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vasto-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vasto-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vasto-1.0.4/VASTO-1.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vasto-1.0.4/VASTO-1.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vasto-1.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vasto-1.0.4"
   },
   "membra": {
     "name": "MEMBRA",
-    "version": "1.0.3",
-    "date": "2026-11-12",
+    "version": "1.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/membra-1.0.3/MEMBRA-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/membra-1.0.3/MEMBRA-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/membra-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/membra-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/membra-1.0.4/MEMBRA-1.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/membra-1.0.4/MEMBRA-1.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/membra-1.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/membra-1.0.4"
   },
   "e888": {
     "name": "888",
-    "version": "1.0.3",
-    "date": "2026-11-12",
+    "version": "1.0.5",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Funciona sem licença dentro do MODAW STUDIO.\n- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Works without a license inside MODAW STUDIO.\n- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/e888-1.0.3/888-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/e888-1.0.3/888-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/e888-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/e888-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/e888-1.0.5/888-1.0.5-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/e888-1.0.5/888-1.0.5-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/e888-1.0.5",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/e888-1.0.5"
   },
   "reliq": {
     "name": "RELIQ",
-    "version": "1.1.0",
-    "date": "2026-11-17",
+    "version": "1.1.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Visual novo: console renderizado com ponte de medidores em vidro preto, toca-discos, válvulas com olho mágico e gravador de rolo animados.\n- Logo novo.\n- Anéis acesos mostram os módulos ligados, e o estroboscópio do prato mostra o wow ao vivo.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- New look: a rendered console with a black-glass meter bridge, an animated turntable, tubes with a magic eye and a reel-to-reel deck.\n- New logo.\n- Lit rings show which modules are on, and the platter strobe shows the wow live.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/reliq-1.1.0/RELIQ-1.1.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/reliq-1.1.0/RELIQ-1.1.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/reliq-1.1.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/reliq-1.1.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/reliq-1.1.1/RELIQ-1.1.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/reliq-1.1.1/RELIQ-1.1.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/reliq-1.1.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/reliq-1.1.1"
   },
   "pulp": {
     "name": "PULP",
-    "version": "1.0.3",
-    "date": "2026-11-15",
+    "version": "1.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Funciona sem licença dentro do MODAW STUDIO e do MODAW FREE.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Runs without a license inside MODAW STUDIO and MODAW FREE.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/pulp-1.0.3/PULP-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/pulp-1.0.3/PULP-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/pulp-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/pulp-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/pulp-1.0.4/PULP-1.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/pulp-1.0.4/PULP-1.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/pulp-1.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/pulp-1.0.4"
   },
   "solid": {
     "name": "Solid",
-    "version": "1.0.2",
-    "date": "2026-11-12",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/solid-1.0.2/Solid-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/solid-1.0.2/Solid-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/solid-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/solid-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/solid-1.0.3/Solid-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/solid-1.0.3/Solid-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/solid-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/solid-1.0.3"
   },
   "veltron": {
     "name": "VELTRON",
-    "version": "1.1.0",
-    "date": "2026-11-17",
+    "version": "1.1.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Interface nova, fotorrealista: painel usinado com o logo impresso, knobs de alumínio recartilhado, teclas iluminadas por baixo e VUs com luz interna quente, vinda de cima.\n- Mesmo som, mesmos presets e a mesma licença; as sessões abrem como antes. Instale por cima da versão atual.",
-      "en": "- All-new photoreal interface: machined faceplate with a printed logo, knurled aluminium knobs, back-lit keys and VU meters with a warm light from the top.\n- Same sound, same presets and the same license; your sessions open as before. Install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/veltron-1.1.0/VELTRON-1.1.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/veltron-1.1.0/VELTRON-1.1.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/veltron-1.1.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/veltron-1.1.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/veltron-1.1.1/VELTRON-1.1.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/veltron-1.1.1/VELTRON-1.1.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/veltron-1.1.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/veltron-1.1.1"
   },
   "studiochorus": {
     "name": "Studio Chorus",
-    "version": "1.0.2",
-    "date": "2026-11-12",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/studiochorus-1.0.2/StudioChorus-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/studiochorus-1.0.2/StudioChorus-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/studiochorus-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/studiochorus-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/studiochorus-1.0.3/StudioChorus-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/studiochorus-1.0.3/StudioChorus-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/studiochorus-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/studiochorus-1.0.3"
   },
   "livre": {
     "name": "Livre",
-    "version": "1.0.3",
-    "date": "2026-11-12",
+    "version": "1.0.4",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/livre-1.0.3/Livre-1.0.3-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/livre-1.0.3/Livre-1.0.3-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/livre-1.0.3",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/livre-1.0.3"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/livre-1.0.4/Livre-1.0.4-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/livre-1.0.4/Livre-1.0.4-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/livre-1.0.4",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/livre-1.0.4"
   },
   "echoorbit": {
     "name": "ECHO ORBIT",
-    "version": "1.0.2",
-    "date": "2026-11-12",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/echoorbit-1.0.2/EchoOrbit-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/echoorbit-1.0.2/EchoOrbit-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/echoorbit-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/echoorbit-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/echoorbit-1.0.3/EchoOrbit-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/echoorbit-1.0.3/EchoOrbit-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/echoorbit-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/echoorbit-1.0.3"
   },
   "vokra": {
     "name": "VOKRA",
-    "version": "1.0.2",
-    "date": "2026-11-12",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vokra-1.0.2/VOKRA-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vokra-1.0.2/VOKRA-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vokra-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vokra-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vokra-1.0.3/VOKRA-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/vokra-1.0.3/VOKRA-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vokra-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/vokra-1.0.3"
   },
   "graziaz": {
     "name": "GraZiaZ De-esser",
-    "version": "1.0.4",
-    "date": "2026-11-27",
+    "version": "1.0.5",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Preset alterado aparece com *, e sem nome ao reabrir.",
-      "en": "- A changed preset shows a *, and no name when reopened."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/graziaz-1.0.4/GraZiaZ-1.0.4-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/graziaz-1.0.4/GraZiaZ-1.0.4-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/graziaz-1.0.4",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/graziaz-1.0.4"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/graziaz-1.0.5/GraZiaZ-1.0.5-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/graziaz-1.0.5/GraZiaZ-1.0.5-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/graziaz-1.0.5",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/graziaz-1.0.5"
   },
   "velta": {
     "name": "Velta",
-    "version": "1.0.4",
-    "date": "2026-11-27",
+    "version": "1.0.5",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- O menu de presets abre logo abaixo do visor, e o do logo e o dos nós onde foram clicados.\n- Preset alterado aparece com *, e sem nome ao reabrir.",
-      "en": "- The preset menu opens right under the preset display, and the logo and node menus where they were clicked.\n- A changed preset shows a *, and no name when reopened."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/velta-1.0.4/Velta-1.0.4-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/velta-1.0.4/Velta-1.0.4-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/velta-1.0.4",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/velta-1.0.4"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/velta-1.0.5/Velta-1.0.5-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/velta-1.0.5/Velta-1.0.5-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/velta-1.0.5",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/velta-1.0.5"
   },
   "allien": {
     "name": "Allien EQ+",
-    "version": "1.0.2",
-    "date": "2026-11-12",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/allien-1.0.2/AllienEQPlus-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/allien-1.0.2/AllienEQPlus-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/allien-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/allien-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/allien-1.0.3/AllienEQPlus-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/allien-1.0.3/AllienEQPlus-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/allien-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/allien-1.0.3"
   },
   "robotone": {
     "name": "ROBOTONE",
-    "version": "1.0.2",
-    "date": "2026-11-12",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/robotone-1.0.2/ROBOTONE-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/robotone-1.0.2/ROBOTONE-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/robotone-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/robotone-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/robotone-1.0.3/ROBOTONE-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/robotone-1.0.3/ROBOTONE-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/robotone-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/robotone-1.0.3"
   },
   "otax": {
     "name": "OTAX",
-    "version": "1.0.2",
-    "date": "2026-11-12",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/otax-1.0.2/OTAX-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/otax-1.0.2/OTAX-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/otax-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/otax-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/otax-1.0.3/OTAX-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/otax-1.0.3/OTAX-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/otax-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/otax-1.0.3"
   },
   "abt": {
     "name": "ABT",
-    "version": "1.0.4",
-    "date": "2026-11-27",
+    "version": "1.0.5",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Preset alterado aparece com *, e sem nome ao reabrir.",
-      "en": "- A changed preset shows a *, and no name when reopened."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/abt-1.0.4/ABT-1.0.4-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/abt-1.0.4/ABT-1.0.4-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/abt-1.0.4",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/abt-1.0.4"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/abt-1.0.5/ABT-1.0.5-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/abt-1.0.5/ABT-1.0.5-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/abt-1.0.5",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/abt-1.0.5"
   },
   "spaceall": {
     "name": "Space All",
-    "version": "1.0.1",
-    "date": "2026-11-12",
+    "version": "1.0.2",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/spaceall-1.0.1/SpaceAll-1.0.1-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/spaceall-1.0.1/SpaceAll-1.0.1-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/spaceall-1.0.1",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/spaceall-1.0.1"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/spaceall-1.0.2/SpaceAll-1.0.2-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/spaceall-1.0.2/SpaceAll-1.0.2-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/spaceall-1.0.2",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/spaceall-1.0.2"
   },
   "arcov": {
     "name": "ARCOV",
-    "version": "1.0.1",
-    "date": "2026-11-12",
+    "version": "1.0.2",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- A ativação e o teste grátis agora são conferidos direto em amira.audio.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
-      "en": "- Activation and the free trial are now checked directly at amira.audio.\n- Same sound, same presets and the same license: install over the version you have."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/arcov-1.0.1/ARCOV-1.0.1-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/arcov-1.0.1/ARCOV-1.0.1-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/arcov-1.0.1",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/arcov-1.0.1"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/arcov-1.0.2/ARCOV-1.0.2-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/arcov-1.0.2/ARCOV-1.0.2-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/arcov-1.0.2",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/arcov-1.0.2"
   },
   "astra": {
     "name": "ASTRA",
-    "version": "1.0.1",
-    "date": "2026-11-13",
+    "version": "1.0.2",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Primeira versão pública: instrumento virtual híbrido com três camadas por som.\n- Cinco motores: Analog, Wavetable, Sampler, Granular e Physical.\n- 300 presets em sete categorias, com busca por nome e tag e presets do usuário.\n- Matriz de modulação de 16 vias, 8 macros, ASTRA ORB, arpejador e sequenciador de 16 passos.\n- Rack de efeitos: drive, EQ, modulação, delay, reverb, compressor, largura e limitador.",
-      "en": "- First public release: a hybrid virtual instrument with three layers per sound.\n- Five engines: Analog, Wavetable, Sampler, Granular and Physical.\n- 300 presets in seven categories, with search by name and tag and user presets.\n- 16-slot modulation matrix, 8 macros, the ASTRA ORB, arpeggiator and 16-step sequencer.\n- Effects rack: drive, EQ, modulation, delay, reverb, compressor, width and limiter."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/astra-1.0.1/ASTRA-1.0.1-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/astra-1.0.1/ASTRA-1.0.1-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/astra-1.0.1",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/astra-1.0.1"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/astra-1.0.2/ASTRA-1.0.2-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/astra-1.0.2/ASTRA-1.0.2-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/astra-1.0.2",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/astra-1.0.2"
   },
   "valvox": {
     "name": "Valvox",
-    "version": "1.0.1",
-    "date": "2026-11-15",
+    "version": "1.0.2",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Chave POWER no painel: desligada, apaga válvula, VU e lâmpadas e o áudio passa sem processamento; ao ligar, estalo, 2 s de chiado e o som entra em fade-in.\n- Hardware Behavior (menu ≡, ligado por padrão): estalos das chaves no estilo de cada circuito e chiado do pré que sobe com GAIN, INPUT, EQ e saída.\n- Painel novo: aço escovado, knobs pretos com emblema gravado, parafusos de titânio com estrela, LED vermelho na placa da válvula, válvula em 2.200 K e VU iluminado de cima.",
-      "en": "- POWER switch on the panel: off turns the tube, VU and lamps dark and passes the audio unprocessed; switching on gives a pop, 2 s of hiss and a fade-in.\n- Hardware Behavior (≡ menu, on by default): switch clicks voiced for each circuit and preamp hiss that rises with GAIN, INPUT, EQ and output.\n- New panel: brushed steel, black knobs with an engraved emblem, titanium star screws, a red LED on the tube board, a 2,200 K tube glow and a top-lit VU."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/valvox-1.0.1/Valvox-1.0.1-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/valvox-1.0.1/Valvox-1.0.1-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/valvox-1.0.1",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/valvox-1.0.1"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/valvox-1.0.2/Valvox-1.0.2-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/valvox-1.0.2/Valvox-1.0.2-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/valvox-1.0.2",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/valvox-1.0.2"
   },
   "t36": {
     "name": "36T",
-    "version": "1.0.1",
-    "date": "2026-11-16",
+    "version": "1.0.2",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Painel com luz frontal suave: aço, legendas e knobs mais visíveis.\n- Parafusos de cabeça reta, rentes à chapa, com encaixe sextavado maior.\n- Som e parâmetros iguais aos da 1.0.0; sessões e presets continuam compatíveis.",
-      "en": "- Panel lit by a soft front light: steel, legends and knobs are easier to see.\n- Flat-head screws, flush with the panel, with a larger hex socket.\n- Sound and parameters unchanged from 1.0.0; sessions and presets stay compatible."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/t36-1.0.1/36T-1.0.1-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/t36-1.0.1/36T-1.0.1-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/t36-1.0.1",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/t36-1.0.1"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/t36-1.0.2/36T-1.0.2-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/t36-1.0.2/36T-1.0.2-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/t36-1.0.2",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/t36-1.0.2"
   },
   "sigma7": {
     "name": "SIGMA 7",
-    "version": "1.0.2",
-    "date": "2026-11-17",
+    "version": "1.0.3",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Correção: o SIGMA 7 não derruba mais o programa ao fechar o DAW.",
-      "en": "- Fix: SIGMA 7 no longer crashes the host when the DAW is closed."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/sigma7-1.0.2/SIGMA7-1.0.2-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/sigma7-1.0.2/SIGMA7-1.0.2-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/sigma7-1.0.2",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/sigma7-1.0.2"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/sigma7-1.0.3/SIGMA7-1.0.3-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/sigma7-1.0.3/SIGMA7-1.0.3-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/sigma7-1.0.3",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/sigma7-1.0.3"
   },
   "dravo": {
     "name": "DRAVO",
-    "version": "1.1.0",
-    "date": "2026-11-17",
+    "version": "1.1.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Instrumento de bateria com dois kits gravados com vários microfones: STUDIO CLASSIC (13 microfones) e MODERN POWER (15 microfones, baixado de dentro do DRAVO).\n- Vista 3D com ponto de batida, pontas de baqueta e batedores, e sete salas que mostram a bateria montada em cada uma.\n- 102 grooves originais em 18 estilos, montador de música, editor simples e TAP TO FIND.\n- Toque ao vivo com controlador MIDI ou com o teclado do computador (KEYS) e arraste o MIDI para a DAW.\n- MY KITS: monte a sua bateria com 3 a 10 golpes de cada peça, a partir dos seus próprios arquivos.",
-      "en": "- Drum instrument with two multi-mic recorded kits: STUDIO CLASSIC (13 microphones) and MODERN POWER (15 microphones, downloaded from inside DRAVO).\n- 3D view with strike point, stick tips and beaters, and seven rooms that show the kit set up in each one.\n- 102 original groove sets in 18 styles, song builder, simple editor and TAP TO FIND.\n- Play live with a MIDI controller or your computer keyboard (KEYS) and drag the MIDI into your DAW.\n- MY KITS: build your own kit with 3 to 10 hits of each piece from your own files."
+      "pt": "- Agora também no Pro Tools: o instalador de Mac traz a opção AAX.\n- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Now in Pro Tools too: the Mac installer includes an AAX option.\n- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/dravo-1.1.0/DRAVO-1.1.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/dravo-1.1.0/DRAVO-1.1.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/dravo-1.1.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/dravo-1.1.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/dravo-1.1.1/DRAVO-1.1.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/dravo-1.1.1/DRAVO-1.1.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/dravo-1.1.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/dravo-1.1.1"
   },
   "torvo": {
     "name": "Torvo Core",
-    "version": "1.0.0",
-    "date": "2026-11-17",
+    "version": "1.0.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Primeira versão pública: compressor VCA analógico com oito curvas de ratio, do 2:1 suave ao CRUSH brick wall.\n- Modos 2ND e 3RD de harmônicos, passa-altas de 3.ª ordem no áudio e HP, PRES e LINK no detector.\n- Modo SLAM, MIX para compressão paralela, HEADROOM, sidechain externo e sobreamostragem de até 4x.\n- Painel de rack fotorrealista com knobs, botões e chave POWER animados e medidor de 16 LEDs; 25 presets.",
-      "en": "- First public release: an analog VCA compressor with eight ratio curves, from a gentle 2:1 to a brick-wall CRUSH.\n- 2ND and 3RD harmonic modes, a 3rd-order audio high-pass and detector HP, PRES and LINK.\n- SLAM all-in mode, MIX for parallel compression, HEADROOM, external sidechain and up to 4x oversampling.\n- Photoreal rack panel with animated knobs, buttons, POWER switch and a 16-step meter; 25 presets."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/torvo-1.0.0/TorvoCore-1.0.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/torvo-1.0.0/TorvoCore-1.0.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/torvo-1.0.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/torvo-1.0.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/torvo-1.0.1/TorvoCore-1.0.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/torvo-1.0.1/TorvoCore-1.0.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/torvo-1.0.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/torvo-1.0.1"
   },
   "bravone4": {
     "name": "AMIRA BRAVON E4",
-    "version": "1.0.1",
-    "date": "2026-11-17",
+    "version": "1.0.2",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Knobs e fader renderizados na mesma luz do painel, com a sombra inteira.\n- Visor do GROUP apagado quando não há grupo.",
-      "en": "- Knobs and fader rendered in the same light as the panel, with their full shadow.\n- GROUP display stays dark when no group is set."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/bravone4-1.0.1/AMIRA-BRAVON-E4-1.0.1-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/bravone4-1.0.1/AMIRA-BRAVON-E4-1.0.1-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/bravone4-1.0.1",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/bravone4-1.0.1"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/bravone4-1.0.2/AMIRA-BRAVON-E4-1.0.2-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/bravone4-1.0.2/AMIRA-BRAVON-E4-1.0.2-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/bravone4-1.0.2",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/bravone4-1.0.2"
   },
   "invora": {
     "name": "INVORA",
-    "version": "1.0.0",
-    "date": "2026-11-17",
+    "version": "1.0.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Primeira versão pública: limiter brickwall de true peak para masterização.\n- LIMIT LEVEL, INPUT GAIN e OUTPUT GAIN, com look-ahead e release adaptativo ao programa.\n- True peak, sobreamostragem de 1x a 16x, stereo link e release AUTO, FAST ou SLOW.\n- Medidores de entrada, saída e redução de ganho, loudness BS.1770 (I, S, M) e monitor de ganho unitário.\n- 11 presets, automação de todos os parâmetros e janela de 50 a 200 %.",
-      "en": "- First public release: a true-peak brickwall limiter for mastering.\n- LIMIT LEVEL, INPUT GAIN and OUTPUT GAIN, with look-ahead and program-dependent release.\n- True peak, oversampling from 1x to 16x, stereo link and AUTO, FAST or SLOW release.\n- Input, output and gain-reduction meters, BS.1770 loudness (I, S, M) and unity-gain monitoring.\n- 11 presets, automation of every parameter and a window that scales from 50 to 200 %."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/invora-1.0.0/INVORA-1.0.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/invora-1.0.0/INVORA-1.0.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/invora-1.0.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/invora-1.0.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/invora-1.0.1/INVORA-1.0.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/invora-1.0.1/INVORA-1.0.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/invora-1.0.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/invora-1.0.1"
   },
   "clivora": {
     "name": "CLIVORA",
-    "version": "1.0.0",
-    "date": "2026-11-17",
+    "version": "1.0.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Primeira versão pública: clipper de precisão para bateria, bus de mix e antes do limiter da master.\n- DRIVE, CEILING, SHAPE contínuo do hard ao soft, OUTPUT e MIX.\n- Sobreamostragem de 1x a 16x (latência zero em 1x) e teto em true peak.\n- MULTIBAND de três bandas, STEREO LINK, MID/SIDE, DELTA e UNITY GAIN.\n- Forma de onda com os picos cortados, medidor de corte, loudness BS.1770 (I, S, M) e 9 presets.",
-      "en": "- First public release: a precision clipper for drums, the mix bus and the stage before the master limiter.\n- DRIVE, CEILING, a continuous hard-to-soft SHAPE, OUTPUT and MIX.\n- Oversampling from 1x to 16x (zero latency at 1x) and a true-peak ceiling.\n- Three-band MULTIBAND, STEREO LINK, MID/SIDE, DELTA and UNITY GAIN.\n- Waveform with the clipped peaks, clip meter, BS.1770 loudness (I, S, M) and 9 presets."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/clivora-1.0.0/CLIVORA-1.0.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/clivora-1.0.0/CLIVORA-1.0.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/clivora-1.0.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/clivora-1.0.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/clivora-1.0.1/CLIVORA-1.0.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/clivora-1.0.1/CLIVORA-1.0.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/clivora-1.0.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/clivora-1.0.1"
   },
   "wokal": {
     "name": "WOKAL",
-    "version": "1.0.0",
-    "date": "2026-11-17",
+    "version": "1.0.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Primeira versão pública: a cadeia de voz completa num plug-in só, da voz crua à voz pronta.\n- Nove etapas em série: CLEAN (limpeza neural e gate), TUNE, TONE, DE-ESS, COMP, COLOR, DOUBLE, SPACE e OUTPUT.\n- LISTEN: ouve uns 10 segundos de voz e ajusta ganho, tom, limpeza, EQ, de-esser, compressão e nível, no próprio computador, sem mexer no que você já ajustou.\n- Vistas EASY (um botão por etapa) e DETAIL, TRACK (latência zero para gravar) e MIX (qualidade máxima), bypass no mesmo volume.\n- 36 presets em 9 estilos: Pop, Rap, R&B, Rock, Gospel, Latin, Podcast, Voice-over e Radio.",
-      "en": "- First public release: the whole vocal chain in one plug-in, from raw voice to finished voice.\n- Nine stages in series: CLEAN (neural cleanup and gate), TUNE, TONE, DE-ESS, COMP, COLOR, DOUBLE, SPACE and OUTPUT.\n- LISTEN: hears about 10 seconds of voice and sets gain, key, cleanup, EQ, de-esser, compression and level, on your own computer, without touching what you have already set.\n- EASY (one knob per stage) and DETAIL views, TRACK (zero latency for recording) and MIX (maximum quality), level-matched bypass.\n- 36 presets in 9 styles: Pop, Rap, R&B, Rock, Gospel, Latin, Podcast, Voice-over and Radio."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/wokal-1.0.0/WOKAL-1.0.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/wokal-1.0.0/WOKAL-1.0.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/wokal-1.0.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/wokal-1.0.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/wokal-1.0.1/WOKAL-1.0.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/wokal-1.0.1/WOKAL-1.0.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/wokal-1.0.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/wokal-1.0.1"
   },
   "alina": {
     "name": "ALINA",
-    "version": "1.0.0",
-    "date": "2026-11-17",
+    "version": "1.0.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Primeira versão pública: alinhamento automático de dobras, backing vocals, harmonias e dublagens ao tempo da voz guia.\n- Guia por uma instância Guide ligada ou pelo side-chain, em até oito grupos; um clique em Align All alinha o grupo inteiro.\n- TIGHTNESS, MAX SHIFT, PROTECT, PITCH MATCH (desligado por padrão) e FORMANT, com 7 presets: Natural, Tight, Very Tight, Doubles, Harmonies, Rap Stacks e ADR.\n- Pontos de sincronia arrastáveis, alinhar ou restaurar só um trecho, antes e depois no mesmo volume e Undo.\n- Latência zero e a gravação na DAW nunca é alterada; app para alinhar arquivos e exportar em WAV.",
-      "en": "- First public release: automatic alignment of doubles, backing vocals, harmonies and dubbed lines to the timing of the guide vocal.\n- Guide from a linked Guide instance or the side-chain, in up to eight groups; one click on Align All aligns the whole group.\n- TIGHTNESS, MAX SHIFT, PROTECT, PITCH MATCH (off by default) and FORMANT, with 7 presets: Natural, Tight, Very Tight, Doubles, Harmonies, Rap Stacks and ADR.\n- Draggable sync points, align or restore just a stretch, before and after at the same level, and Undo.\n- Zero latency, and the recording in your DAW is never changed; an app to align files and export them as WAV."
+      "pt": "- Corrigido: a DAW podia fechar com erro ao sair, depois de aberta a janela do ALINA.\n- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Fixed: the DAW could end with an error on quitting once the ALINA window had been opened.\n- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/alina-1.0.0/ALINA-1.0.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/alina-1.0.0/ALINA-1.0.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/alina-1.0.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/alina-1.0.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/alina-1.0.1/ALINA-1.0.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/alina-1.0.1/ALINA-1.0.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/alina-1.0.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/alina-1.0.1"
   },
   "q40pro": {
     "name": "Amira Q40 Pro",
-    "version": "1.0.0",
-    "date": "2026-11-30",
+    "version": "1.0.1",
+    "date": "2026-12-31",
     "notes": {
-      "pt": "- Primeira versão pública: equalizador de 40 bandas com bell, shelves, cortes de 6 a 96 dB/oct, notch, band pass, tilt e all pass.\n- EQ dinâmico e Stereo, L, R, Mid ou Side em cada banda.\n- Zero Latency e Natural Response (2x).\n- Assist: reconhece a fonte, encontra o que sai do esperado e propõe a banda para aplicar.\n- Context com Amira Link: Mix Hub, conflitos entre faixas e Unmask dinâmico.\n- Analisador pré e pós, Auto Gain, A/B e 21 presets.",
-      "en": "- First public release: a 40-band equalizer with bell, shelves, cuts from 6 to 96 dB/oct, notch, band pass, tilt and all pass.\n- Dynamic EQ and Stereo, L, R, Mid or Side on every band.\n- Zero Latency and Natural Response (2x).\n- Assist: recognises the source, finds what stands out and proposes the band to apply.\n- Context with Amira Link: Mix Hub, conflicts between tracks and dynamic Unmask.\n- Pre and post analyzer, Auto Gain, A/B and 21 presets."
+      "pt": "- Ao ativar a licença, uma caixa pede o aceite dos Termos de Uso e do Contrato de Licença (EULA) e avisa que a compra ativada não tem devolução. A confirmação chega por e-mail.\n- Quem já ativou não precisa fazer nada.\n- Mesmo som, mesmos presets e a mesma licença: instale por cima da versão atual.",
+      "en": "- Activating a license now asks you to tick a box: it accepts the Terms of Use and the License Agreement (EULA) and says that an activated purchase is no longer refundable. A confirmation arrives by e-mail.\n- If your license is already active, there is nothing to do.\n- Same sound, same presets and the same license: install over the version you have."
     },
-    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/q40pro-1.0.0/Amira-Q40-Pro-1.0.0-Mac.pkg",
-    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/q40pro-1.0.0/Amira-Q40-Pro-1.0.0-Windows-Setup.exe",
-    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/q40pro-1.0.0",
-    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/q40pro-1.0.0"
+    "mac": "https://github.com/neuradataai-bot/amira-plugins/releases/download/q40pro-1.0.1/Amira-Q40-Pro-1.0.1-Mac.pkg",
+    "win": "https://github.com/neuradataai-bot/amira-plugins/releases/download/q40pro-1.0.1/Amira-Q40-Pro-1.0.1-Windows-Setup.exe",
+    "page": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/q40pro-1.0.1",
+    "url": "https://github.com/neuradataai-bot/amira-plugins/releases/tag/q40pro-1.0.1"
   }
 }
